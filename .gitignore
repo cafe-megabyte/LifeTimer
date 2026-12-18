@@ -1,2 +1,5 @@
 # Build number, written before every build (see Config/Version.xcconfig)
 Config/BuildNumber.xcconfig
+
+# MacOS metadata
+.DS_Store

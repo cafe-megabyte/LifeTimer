@@ -10,8 +10,10 @@
 <p align="center">How long ago did it last happen?</p>
 
 <p align="center">
-  <img src="Docs/screenshot-light.png" width="45%" alt="Life Timer on iPhone Duo, light appearance">
-  <img src="Docs/screenshot-dark.png" width="45%" alt="Life Timer on iPhone Duo, dark appearance">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Docs/screenshot-dark.png">
+    <img src="Docs/screenshot-light.png" width="380" alt="Life Timer on iPhone Duo">
+  </picture>
 </p>
 
 A list of things and the time since each last happened. Tap a title to rename it, the timestamp to change it,
